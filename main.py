@@ -1,8 +1,11 @@
 first=input("Enter the first number: ")
 second = input("Enter the second number: ")
 
-num = int(first)
+num1 = int(first)
 num2 = int(second)
 
-result=num+num2
+result=num1+num2
+sub_result=num1-num2
+
 print("Sum: ", result)
+print("Differenct: ", sub_result)
