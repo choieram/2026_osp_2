@@ -6,6 +6,8 @@ num2 = int(second)
 
 result=num1+num2
 sub_result=num1-num2
+mul_result=num1*num2
 
 print("Sum: ", result)
 print("Differenct: ", sub_result)
+print("Product: ", mul_result)
